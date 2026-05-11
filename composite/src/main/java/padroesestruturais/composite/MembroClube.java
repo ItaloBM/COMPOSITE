@@ -1,4 +1,5 @@
 package padroesestruturais.composite;
 
-public class MembroClube {
+public interface MembroClube {
+    double getSalario();
 }
